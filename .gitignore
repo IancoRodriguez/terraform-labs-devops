@@ -1,0 +1,21 @@
+# Terraform local state
+**/.terraform/
+**/.terraform.lock.hcl
+**/terraform.tfstate
+**/terraform.tfstate.backup
+**/terraform.tfstate.*.backup
+
+# Variable files that may contain secrets
+**/secrets.tfvars
+**/*.auto.tfvars
+!**/web.auto.tfvars
+
+# Crash logs
+crash.log
+crash.*.log
+
+# SSH keys
+**/*.pem
+
+# OS files
+.DS_Store
